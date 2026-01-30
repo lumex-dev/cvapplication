@@ -1,0 +1,20 @@
+.preview {
+  background-color: white;
+  border-radius: 10px;
+  color: black;
+  height: 1600px;
+  width: 600px;
+  padding: 12px;
+  margin: 0px;
+}
+
+.previewGen,
+.previewEdu {
+  border-bottom: solid 1px black;
+}
+
+.previewEdu {
+  border-bottom: dashed 0.5px;
+  margin: 0px;
+  padding: 0px;
+}

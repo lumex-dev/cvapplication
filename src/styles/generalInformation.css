@@ -1,0 +1,34 @@
+.generalInformation {
+  background-color: #213547;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.inputFields {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.eduEntry,
+.profEntry {
+  display: flex;
+  align-items: center;
+  background-color: cadetblue;
+  border-radius: 12px;
+}
+
+.editButton,
+.deleteButton {
+  height: 40px;
+  /* width: 80px; */
+}
+
+.deleteButton {
+  background-color: red;
+}
+.presentEntries {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
